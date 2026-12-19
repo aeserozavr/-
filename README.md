@@ -45,7 +45,7 @@
 | 'client_id' | SERIAL | PRIMARY KEY | Айди клиента |
 | 'client_name'| VARCHAR | NOT NULL | Имя и Фамилия |
 | 'address' | VARCHAR | NOT NULL| Адрес доставки |
-| 'client_phone'| VARCHAR(20) | без ограничений, можно NULL | Номер телефона(без -, + и пробелов) |
+| 'client_phone'| VARCHAR(20), UNIQUE | без ограничений, можно NULL | Номер телефона(без -, + и пробелов) |
 
 ### 3. orders
 
@@ -78,7 +78,7 @@
 | --- | --- | --- | --- |
 | 'supplier_id' | SERIAL | PRIMARY KEY | Айди поставщика |
 | 'supplier_name'| VARCHAR | NOT NULL | Название компании |
-| 'supplier_phone'| VARCHAR(20) | NOT NULL | Номер телефона(без -, + и пробелов) |
+| 'supplier_phone'| VARCHAR(20), UNIQUE | NOT NULL | Номер телефона(без -, + и пробелов) |
 
 ### 6. supplies
 
@@ -116,3 +116,67 @@
 
 Товары хранятся не в orders, а в order_products, и поэтому нам не нужен список(1НФ) и не нужно повторять один и тот же заказ несколько раз(2НФ)
 Товары хранятся не в supplies, а в supply_products, и поэтому нам не нужен список(1НФ) и не нужно повторять одну и ту же поставку несколько раз(2НФ)
+
+## Mermaid
+
+```mermaid
+
+erDiagram
+    PRODUCTS ||--o{ ORDER_PRODUCTS : "входит в"
+    ORDERS ||--o{ ORDER_PRODUCTS : "содержит"
+    CLIENTS ||--o{ ORDERS : "оформляет"
+    PRODUCTS ||--o{ SUPPLY_PRODUCTS : "входит в"
+    SUPPLIES ||--o{ SUPPLY_PRODUCTS : "содержит"
+    SUPPLIERS ||--o{ SUPPLIES : "осуществляет"
+
+    PRODUCTS {
+        int product_id PK
+        varchar product_name
+        int price
+        int amount
+        varchar category
+    }
+
+    CLIENTS {
+        int client_id PK
+        varchar client_name
+        varchar address
+        varchar client_phone "UNIQUE"
+    }
+
+    ORDERS {
+        int order_id PK
+        int client_id FK
+        timestamp created_at
+        varchar status
+    }
+
+    ORDER_PRODUCTS {
+        int order_product_id PK
+        int order_id FK
+        int product_id FK
+        int order_quantity
+        int order_price
+    }
+
+    SUPPLIERS {
+        int supplier_id PK
+        varchar supplier_name
+        varchar supplier_phone "UNIQUE"
+    }
+
+    SUPPLIES {
+        int supply_id PK
+        int supplier_id FK
+        timestamp created_at
+        varchar status
+    }
+
+    SUPPLY_PRODUCTS {
+        int supply_product_id PK
+        int supply_id FK
+        int product_id FK
+        int supply_quantity
+        int supply_price
+    }
+```
