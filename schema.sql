@@ -25,7 +25,7 @@ CREATE TABLE orders (
 order_id SERIAL PRIMARY KEY,
 client_id INT NOT NULL REFERENCES clients(client_id),
 created_at TIMESTAMP NOT NULL,
-status VARCHAR CHECK(status IN ('Оформлен', 'Едет', 'Приехал', 'Завершён'))
+status VARCHAR CHECK(status IN ('Оформлен', 'Едет', 'Приехал', 'Завершён')) NOT NULL
 );
 
 CREATE TABLE order_products (
@@ -46,7 +46,7 @@ CREATE TABLE supplies (
 supply_id SERIAL PRIMARY KEY,
 supplier_id INT NOT NULL REFERENCES suppliers(supplier_id),
 created_at TIMESTAMP NOT NULL,
-status VARCHAR CHECK(status IN ('Собирается', 'В пути', 'Принята', 'Расфасована'))
+status VARCHAR CHECK(status IN ('Собирается', 'В пути', 'Принята', 'Расфасована')) NOT NULL
 );
 
 CREATE TABLE supply_products (
