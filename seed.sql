@@ -101,7 +101,6 @@ INSERT INTO orders (client_id, created_at, status) VALUES
 (8, '2026-08-21 12:10:55', 'Завершён'),
 (9, '2026-05-16 12:28:44', 'Завершён'),
 (1, '2026-02-21 13:44:01', 'Завершён'),
-(1, '2026-06-25 20:50:46', 'Завершён');
 
 INSERT INTO supplies (supplier_id, created_at, status) VALUES
 (1, '2026-10-01 00:00:00', 'Расфасована'),
@@ -130,7 +129,6 @@ INSERT INTO supplies (supplier_id, created_at, status) VALUES
 (9, '2026-08-21 12:10:55', 'Расфасована'),
 (9, '2026-05-16 12:28:44', 'Расфасована'),
 (19, '2026-02-21 15:42:05', 'Расфасована'),
-(16, '2026-02-27 21:33:26', 'Расфасована');
 
 INSERT INTO order_products (order_id, product_id, order_quantity, order_price) VALUES
 (1, 19, 1, 1000*1),

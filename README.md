@@ -101,7 +101,7 @@
 | 'supply_id' | INT | FOREIGN KEY -> supplies(supply_id), NOT NULL | Айди поставки |
 | 'product_id' | INT | FOREIGN KEY -> products(product_id), NOT NULL| Айди продукта |
 | 'supply_quantity'| INT | NOT NULL, CHECK(supply_quantity > 0) | Количество |
-| 'supply_r_price'| INT | NOT NULL CHECK(supply_price > 0)| Общая цена |
+| 'supply_price'| INT | NOT NULL CHECK(supply_price > 0)| Общая цена |
 
 ## Связи между таблицами
 

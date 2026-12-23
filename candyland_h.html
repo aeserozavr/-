@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> CandyLand - Рабочее место менеджера </title>
+    <link rel="stylesheet" href="candyland_c.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="candyland">
+                <span class="logo"> 🍭 CandyLand 🍬 </span>
+                <span class="place"> Рабочее место менеджера </span>
+            </div>
+            <nav class="nav">
+                <a href="#catalog"> К каталогу </a>
+                <a href="#report"> К отчёту </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <section id="catalog" class="card">
+            <div class="section-header">
+                <h2> Каталог Сладостей </h2>
+                <input type="search" class="search-row" placeholder="Поиск по названию">
+            </div>
+            <div class="table-wrap">
+                <table class="catalog-table">
+                    <thead>
+                        <tr>
+                            <th> Выбор </th>
+                            <th> ID </th>
+                            <th> Название </th>
+                            <th> Категория </th>
+                            <th> Цена </th>
+                            <th> Остаток </th>
+                            <th> Стоимость </th>
+                            <th> Статус </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>1</td>
+                            <td>Шоколадное яйцо</td>
+                            <td>Шоколад</td>
+                            <td>300 ₽</td>
+                            <td>20</td>
+                            <td>6 000 ₽</td>
+                            <td><span class="badge ok">Нормально</span></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>2</td>
+                            <td>Шоколадное печенье упаковка</td>
+                            <td>Шоколад</td>
+                            <td>250 ₽</td>
+                            <td>30</td>
+                            <td>7 500 ₽</td>
+                            <td><span class="badge high">Много</span></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox" checked></td>
+                            <td>3</td>
+                            <td>Шоколадный батончик</td>
+                            <td>Шоколад</td>
+                            <td>40 ₽</td>
+                            <td>50</td>
+                            <td>2 000 ₽</td>
+                            <td><span class="badge high">Много</span></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>4</td>
+                            <td>Молочная шоколадка</td>
+                            <td>Шоколад</td>
+                            <td>80 ₽</td>
+                            <td>30</td>
+                            <td>2 400 ₽</td>
+                            <td><span class="badge high">Много</span></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>5</td>
+                            <td>Белая шоколадка</td>
+                            <td>Шоколад</td>
+                            <td>80 ₽</td>
+                            <td>13</td>
+                            <td>1 040 ₽</td>
+                            <td><span class="badge ok">Нормально</span></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>6</td>
+                            <td>Тёмная шоколадка</td>
+                            <td>Шоколад</td>
+                            <td>80 ₽</td>
+                            <td>9</td>
+                            <td>720 ₽</td>
+                            <td><span class="badge low">Мало</span></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>7</td>
+                            <td>Шоколадный кекс</td>
+                            <td>Шоколад</td>
+                            <td>55 ₽</td>
+                            <td>6</td>
+                            <td>330 ₽</td>
+                            <td><span class="badge low">Мало</span></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>8</td>
+                            <td>Японский пудинг</td>
+                            <td>Желе и мармелад</td>
+                            <td>120 ₽</td>
+                            <td>29</td>
+                            <td>3 480 ₽</td>
+                            <td><span class="badge ok">Нормально</span></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>9</td>
+                            <td>Мармеладные мишки</td>
+                            <td>Желе и мармелад</td>
+                            <td>110 ₽</td>
+                            <td>52</td>
+                            <td>5 720 ₽</td>
+                            <td><span class="badge high">Много</span></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox" checked></td>
+                            <td>10</td>
+                            <td>Мармеладные червячки</td>
+                            <td>Желе и мармелад</td>
+                            <td>110 ₽</td>
+                            <td>25</td>
+                            <td>2 750 ₽</td>
+                            <td><span class="badge ok">Нормально</span></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>11</td>
+                            <td>Желейные конфеты упаковка</td>
+                            <td>Желе и мармелад</td>
+                            <td>80 ₽</td>
+                            <td>40</td>
+                            <td>3 200 ₽</td>
+                            <td><span class="badge high">Много</span></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>12</td>
+                            <td>Карамельные конфеты упаковка</td>
+                            <td>Карамель</td>
+                            <td>200 ₽</td>
+                            <td>41</td>
+                            <td>8 200 ₽</td>
+                            <td><span class="badge high">Много</span></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>13</td>
+                            <td>Клубничный леденец</td>
+                            <td>Карамель</td>
+                            <td>15 ₽</td>
+                            <td>100</td>
+                            <td>1 500 ₽</td>
+                            <td><span class="badge high">Много</span></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>14</td>
+                            <td>Яблочный леденец</td>
+                            <td>Карамель</td>
+                            <td>15 ₽</td>
+                            <td>23</td>
+                            <td>345 ₽</td>
+                            <td><span class="badge ok">Нормально</span></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>15</td>
+                            <td>Апельсиновый леденец</td>
+                            <td>Карамель</td>
+                            <td>15 ₽</td>
+                            <td>97</td>
+                            <td>1 455 ₽</td>
+                            <td><span class="badge high">Много</span></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>16</td>
+                            <td>Карамельный кекс</td>
+                            <td>Карамель</td>
+                            <td>55 ₽</td>
+                            <td>8</td>
+                            <td>440 ₽</td>
+                            <td><span class="badge low">Мало</span></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>17</td>
+                            <td>Клубничный мармелад упаковка</td>
+                            <td>Зефир и маршмеллоу</td>
+                            <td>220 ₽</td>
+                            <td>14</td>
+                            <td>3 080 ₽</td>
+                            <td><span class="badge ok">Нормально</span></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>18</td>
+                            <td>Ванильный зефир упаковка</td>
+                            <td>Зефир и маршмеллоу</td>
+                            <td>185 ₽</td>
+                            <td>17</td>
+                            <td>3 145 ₽</td>
+                            <td><span class="badge ok">Нормально</span></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>19</td>
+                            <td>Новогодний набор</td>
+                            <td>Без категории</td>
+                            <td>1 000 ₽</td>
+                            <td>12</td>
+                            <td>12 000 ₽</td>
+                            <td><span class="badge ok">Нормально</span></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox" disabled></td>
+                            <td>20</td>
+                            <td>Набор-сюрприз</td>
+                            <td>Без категории</td>
+                            <td>800 ₽</td>
+                            <td>0</td>
+                            <td>0 ₽</td>
+                            <td><span class="badge empty">Вообще нет</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <aside class="card">
+            <h3> Новый заказ </h3>
+            <form class="order-form">
+                <label for="client-select"> Выбор клиента </label>
+                <select id="client-select" class="form-control">
+                    <option value="1">1 — Анна Соколова</option>
+                    <option value="2">2 — Дмитрий Петров</option>
+                    <option value="3" selected>3 — Игорь Песков</option>
+                    <option value="4">4 — Екатерина Виноградова</option>
+                    <option value="5">5 — Юлия Беляева</option>
+                    <option value="6">6 — Роман Голубев</option>
+                    <option value="7">7 — Дарья Козлова</option>
+                    <option value="8">8 — Кирилл Зайцев</option>
+                    <option value="9">9 — Алексей Воробьёв</option>
+                    <option value="10">10 — Ксения Морозова</option>
+                    <option value="11">11 — Ольга Волкова</option>
+                    <option value="12">12 — Елена Громова</option>
+                    <option value="13">13 — Захар Мельников</option>
+                    <option value="14">14 — Анна Фёдорова</option>
+                    <option value="15">15 — Руслан Жуков</option>
+                    <option value="16">16 — Олег Комаров</option>
+                    <option value="17">17 — Диана Кузнецова</option>
+                    <option value="18">18 — Виктор Белов</option>
+                    <option value="19">19 — Степан Осипов</option>
+                    <option value="20">20 — Кристина Орлова</option>
+                </select>
+
+                <div class="selected-items">
+                    <h3>Выбранные сладости</h3>
+                    <div class="selected-row">
+                        <span>Шоколадный батончик</span>
+                        <input type="number" value="3" min="1" max="20" class="qty-input">
+                    </div>
+                    <div class="selected-row">
+                        <span>Мармеладные червячки</span>
+                        <input type="number" value="1" min="1" max="6" class="qty-input">
+                    </div>
+                </div>
+
+                <div class="order-total">Итого: <strong> 230 ₽</strong></div>
+                <button type="submit" class="btn-submit" disabled>Оформить заказ</button>
+            </form>
+        </aside>
+    </main>
+
+    <section id="report" class="report-container">
+        <div class="card">
+            <h3> Отчёт за ноябрь </h3>
+            <p class="report-note">
+                Сводка по количеству заказов за ноябрь 2026 года (период: 01.11.2026 – 01.12.2026).
+                Показаны клиенты, оформившие хотя бы 1 заказ.
+            </p>
+
+            <div class="table-wrap">
+                <table class="catalog-table">
+                    <thead>
+                        <tr>
+                            <th>Период</th>
+                            <th>ID клиента</th>
+                            <th>Количество заказов</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Ноябрь 2026</td>
+                            <td>13</td>
+                            <td>2</td>
+                        </tr>
+                        <tr>
+                            <td>Ноябрь 2026</td>
+                            <td>3</td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <td>Ноябрь 2026</td>
+                            <td>5</td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <td>Ноябрь 2026</td>
+                            <td>6</td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <td>Ноябрь 2026</td>
+                            <td>7</td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <td>Ноябрь 2026</td>
+                            <td>11</td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <td>Ноябрь 2026</td>
+                            <td>12</td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <td>Ноябрь 2026</td>
+                            <td>15</td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <td>Ноябрь 2026</td>
+                            <td>16</td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <td>Ноябрь 2026</td>
+                            <td>17</td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <td>Ноябрь 2026</td>
+                            <td>18</td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <td>Ноябрь 2026</td>
+                            <td>19</td>
+                            <td>1</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
